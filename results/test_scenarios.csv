@@ -1,0 +1,4 @@
+Scenario,Probability,Prediction,Risk,Action,First tip
+"A. New fibre customer, month-to-month",0.7572827718346206,Churn,High,Contact soon and consider a targeted retention incentive or discount.,Discuss a one-year or two-year plan with a loyalty benefit.
+"B. DSL customer, 15 months, month-to-month",0.42342917388326046,Churn,Medium,Offer personalised engagement and a service-support check-in.,Discuss a one-year or two-year plan with a loyalty benefit.
+"C. Loyal family, two-year plan",0.0058454433043590714,Stay,Low,Continue regular engagement. No special offer is needed.,-

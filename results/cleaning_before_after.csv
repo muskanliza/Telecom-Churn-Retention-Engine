@@ -1,0 +1,7 @@
+,Before,After
+Rows,7043,7043
+Columns,21,21
+TotalCharges type,object,float64
+Blank values,11,0
+SeniorCitizen type,int64,object
+Exact duplicates,0,0

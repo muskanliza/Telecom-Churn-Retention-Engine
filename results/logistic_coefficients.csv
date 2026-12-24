@@ -1,0 +1,41 @@
+,coefficient
+num__tenure,-1.3314
+cat__Contract_Two year,-1.1167
+cat__PhoneService_Yes,-0.8389
+cat__OnlineBackup_No internet service,-0.7679
+cat__Contract_One year,-0.5441
+cat__OnlineSecurity_Yes,-0.4812
+cat__TechSupport_Yes,-0.4705
+cat__InternetService_DSL,-0.301
+cat__OnlineBackup_Yes,-0.2659
+cat__Dependents_Yes,-0.1612
+cat__MultipleLines_No,-0.1516
+cat__DeviceProtection_Yes,-0.1359
+cat__PaymentMethod_Credit card (automatic),-0.1164
+cat__gender_Male,-0.0551
+cat__StreamingMovies_No,-0.0522
+cat__PaymentMethod_Mailed check,-0.0407
+cat__Partner_Yes,-0.0084
+cat__StreamingTV_Yes,0.0
+cat__StreamingTV_No,0.0
+cat__TechSupport_No internet service,0.0
+cat__StreamingTV_No internet service,0.0
+cat__MultipleLines_Yes,0.0
+cat__TechSupport_No,0.0
+cat__DeviceProtection_No internet service,0.0
+cat__StreamingMovies_Yes,0.0
+cat__OnlineSecurity_No internet service,0.0
+cat__InternetService_No,0.0
+cat__PaymentMethod_Bank transfer (automatic),0.0
+cat__StreamingMovies_No internet service,0.0
+cat__MultipleLines_No phone service,0.0
+cat__OnlineSecurity_No,0.0001
+cat__OnlineBackup_No,0.0014
+cat__DeviceProtection_No,0.0019
+cat__InternetService_Fiber optic,0.0814
+cat__Contract_Month-to-month,0.1649
+cat__SeniorCitizen_Yes,0.2415
+cat__PaymentMethod_Electronic check,0.2614
+cat__PaperlessBilling_Yes,0.36
+num__MonthlyCharges,0.4781
+num__TotalCharges,0.6347

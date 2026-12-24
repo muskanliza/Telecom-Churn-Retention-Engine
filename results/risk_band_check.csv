@@ -1,0 +1,4 @@
+band,customers,mean_predicted,actual_churn_rate
+Low,894,0.101,0.104
+Medium,317,0.452,0.42
+High,198,0.698,0.747

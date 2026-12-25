@@ -1,6 +1,6 @@
 # Executive Memo: Keeping Customers from Leaving
 
-**To:** Retention Manager | **From:** Muskan Jahan Liza, Junior Data Scientist | **Subject:** Churn Risk Calculator
+**To:** Retention Manager | **From:** Liza Akter, Mohima Akter Bintu, Kamrun Nahar Begum Nila, Fariha Jannat Mim (CSE353 Project Team) | **Subject:** Churn Risk Calculator
 
 ## Business problem
 In our sample of 7,043 customers, 26.5% left. Losing them costs recurring revenue, and offering discounts to everyone would waste money.
@@ -26,7 +26,5 @@ The data is a public IBM sample, one snapshot with no dates, so performance on o
 | C. Loyal family, two-year plan | 0.6% | Low | Continue regular engagement. No special offer is needed. |
 
 ## Project Resources
-
-https://telecom-churn-retention-engine-fpczjnpjhw6docoj7h2vud.streamlit.app/, 
-
-https://github.com/muskanliza/Telecom-Churn-Retention-Engine
+- Live app: <https://telecom-churn-retention-engine-fpczjnpjhw6docoj7h2vud.streamlit.app/>
+- Repository: <https://github.com/muskanliza/Telecom-Churn-Retention-Engine>

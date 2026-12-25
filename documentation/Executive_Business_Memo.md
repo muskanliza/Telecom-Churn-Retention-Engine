@@ -24,3 +24,9 @@ The data is a public IBM sample, one snapshot with no dates, so performance on o
 | A. New fibre customer, month-to-month | 75.7% | High | Contact soon and consider a targeted retention incentive or discount. Discuss a one-year or two-year plan with a loyalty benefit. |
 | B. DSL customer, 15 months, month-to-month | 42.3% | Medium | Offer personalised engagement and a service-support check-in. Discuss a one-year or two-year plan with a loyalty benefit. |
 | C. Loyal family, two-year plan | 0.6% | Low | Continue regular engagement. No special offer is needed. |
+
+## Project Resources
+
+https://telecom-churn-retention-engine-fpczjnpjhw6docoj7h2vud.streamlit.app/, 
+
+https://github.com/muskanliza/Telecom-Churn-Retention-Engine

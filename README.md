@@ -1,3 +1,6 @@
+
+https://github.com/muskanliza/Telecom-Churn-Retention-Engine/tree/main
+https://telecom-churn-retention-engine-fpczjnpjhw6docoj7h2vud.streamlit.app/
 # Telecom Customer Churn & Retention Engine
 
 **Applied Data Mining & End-to-End AI Deployment: From Raw Data Hygiene to a Live Public Web App**

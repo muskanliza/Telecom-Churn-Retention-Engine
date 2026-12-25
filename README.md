@@ -1,12 +1,11 @@
-
-https://github.com/muskanliza/Telecom-Churn-Retention-Engine/tree/main
-https://telecom-churn-retention-engine-fpczjnpjhw6docoj7h2vud.streamlit.app/
 # Telecom Customer Churn & Retention Engine
 
 **Applied Data Mining & End-to-End AI Deployment: From Raw Data Hygiene to a Live Public Web App**
 Track A: Telecom Customer Churn (binary classification)
 
-**Live app:** _not deployed yet. Add the Streamlit URL here after deployment._
+**Live app:** <https://telecom-churn-retention-engine-fpczjnpjhw6docoj7h2vud.streamlit.app/>
+
+**Repository:** <https://github.com/muskanliza/Telecom-Churn-Retention-Engine>
 
 ## 1. Project overview
 An end-to-end data mining project: raw customer data is cleaned and analysed, four classifiers are
@@ -44,7 +43,7 @@ Telecom_Churn_Retention_Engine/
 ├── results/                   Metrics tables, confusion matrices, ROC, feature importance
 ├── visualizations/            EDA charts
 ├── documentation/             Executive memo (Markdown and PDF), validation report
-├── .streamlit/config.toml     App theme
+├── runtime.txt                Python version (3.12)
 ├── requirements.txt           App dependencies
 ├── requirements-notebook.txt  Extra packages for running the notebook locally
 └── README.md
@@ -126,7 +125,9 @@ streamlit run app/app.py
 3. Sign in at <https://share.streamlit.io> with GitHub and click **Create app**.
 4. Choose the repository and branch `main`, and set the main file path to `app/app.py`.
 5. In **Advanced settings**, choose **Python 3.12**, then **Deploy**.
-6. Test a prediction on the live page and add the URL at the top of this file.
+6. Test a prediction on the live page.
+
+The deployed app is linked at the top of this file.
 
 ## 14. Application features
 - Dropdowns, a tenure slider and number inputs for all 19 model inputs
@@ -146,9 +147,18 @@ streamlit run app/app.py
 ## 16. Academic project information
 | | |
 |---|---|
-| Student | Muskan Jahan Liza |
-| Programme | BSc Computer Science |
+| University | Southeast University |
+| Department | Computer Science and Engineering |
+| Course | CSE353: Introduction to Data Mining |
+| Section | 2 |
+| Instructor | Md. Mijanur Rahman, Assistant Professor, Department of CSE |
 | Assignment | Applied Data Mining & End-to-End AI Deployment |
 | Track | A: Telecom Customer Churn & Retention Engine |
-| Student ID | _to be filled in_ |
-| Course code / instructor | _to be filled in_ |
+
+### Team members
+| Name | Student ID |
+|---|---|
+| Liza Akter | 2023200000559 |
+| Mohima Akter Bintu | 2023200000430 |
+| Kamrun Nahar Begum Nila | 2023200000436 |
+| Fariha Jannat Mim | 2023200000163 |
